@@ -103,7 +103,7 @@ Protean.call(pid, {"Set", {:max, 10}})
 # %Protean.Context{
 #   assigns: %{count: 5, max: 10, min: nil},
 #   event: {"Set", {:max, 10}},
-#   value: MapSet.new([["active", "#"]])
+#   value: MapSet.new([[:active, "#"]])
 # }
 
 Enum.each(1..20, fn _ -> Protean.send(pid, "Inc") end)
